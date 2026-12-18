@@ -1,6 +1,6 @@
 {
   "name": "withserena",
-  "displayName": "WithSerena",
+  "displayName": "Serena",
   "description": "Read and update your Serena (withserena.ai) tasks, projects, notes, and decisions from Claude Code.",
   "version": "1.0.0",
   "author": {
@@ -9,6 +9,11 @@
   },
   "license": "MIT",
   "homepage": "https://withserena.ai",
+  "repository": "https://github.com/mind-flow-tech/serena-plugin",
+  "documentationUrl": "https://withserena.ai/docs/integrations/mcp",
+  "supportUrl": "https://withserena.ai/docs/settings/contact-us",
   "privacyPolicyUrl": "https://withserena.ai/privacy",
+  "termsOfServiceUrl": "https://withserena.ai/terms",
+  "keywords": ["productivity", "project-management", "tasks", "notes", "decisions", "mcp"],
   "icon": ".claude-plugin/icon.png"
 }
