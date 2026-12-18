@@ -1,0 +1,12 @@
+{
+  "name": "serena",
+  "displayName": "Serena",
+  "description": "Read and update your Serena tasks, projects, and decisions from Claude Code.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Serena",
+    "url": "https://withserena.ai"
+  },
+  "license": "MIT",
+  "homepage": "https://withserena.ai"
+}
