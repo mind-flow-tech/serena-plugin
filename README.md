@@ -1,6 +1,6 @@
 # Serena
 
-Serena is a shared work record for a small team and its agents. This plugin connects Claude Code to your Serena workspace over the hosted MCP endpoint at `https://withserena.ai/api/mcp`. Once connected, Claude can plan and steer goals, list and update tasks, read notes and decisions, and look up work context for the projects you can already open. It runs as you, under the scopes you approve at sign-in. The plugin installs no background process.
+Serena is an AI assistant for planning, execution, and shared context across you and your agents. This plugin connects Claude Code to your Serena account over the hosted MCP endpoint at `https://withserena.ai/api/mcp`. Once connected, Claude can track and steer goals, list and update tasks and projects, read notes and decisions, and keep shared context current as you work. It runs as you, under the scopes you approve at sign-in. The plugin installs no background process.
 
 ## What this plugin sends and fetches
 

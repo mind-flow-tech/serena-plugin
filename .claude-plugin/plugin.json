@@ -1,7 +1,7 @@
 {
   "name": "withserena",
   "displayName": "Serena (withserena.ai)",
-  "description": "Plan and steer your Serena goals, tasks, projects, notes, and decisions from Claude Code.",
+  "description": "Your AI assistant for planning, execution, and shared context: goals, tasks, projects, notes, and decisions across you and your agents.",
   "version": "1.0.0",
   "author": {
     "name": "Mind Flow Technologies Inc.",
