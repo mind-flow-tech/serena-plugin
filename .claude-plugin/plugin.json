@@ -1,6 +1,6 @@
 {
-  "name": "serena-ai",
-  "displayName": "Serena",
+  "name": "withserena",
+  "displayName": "Serena (withserena.ai)",
   "description": "Read and update your Serena tasks, projects, notes, and decisions from Claude Code.",
   "version": "1.0.0",
   "author": {
