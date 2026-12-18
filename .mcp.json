@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "serena": {
+    "withserena": {
       "type": "http",
       "url": "https://withserena.ai/api/mcp"
     }

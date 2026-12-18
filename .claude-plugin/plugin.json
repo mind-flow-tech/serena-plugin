@@ -1,12 +1,14 @@
 {
-  "name": "serena",
-  "displayName": "Serena",
-  "description": "Read and update your Serena tasks, projects, and decisions from Claude Code.",
+  "name": "withserena",
+  "displayName": "WithSerena",
+  "description": "Read and update your Serena (withserena.ai) tasks, projects, notes, and decisions from Claude Code.",
   "version": "1.0.0",
   "author": {
-    "name": "Serena",
+    "name": "Mind Flow Technologies Inc.",
     "url": "https://withserena.ai"
   },
   "license": "MIT",
-  "homepage": "https://withserena.ai"
+  "homepage": "https://withserena.ai",
+  "privacyPolicyUrl": "https://withserena.ai/privacy",
+  "icon": ".claude-plugin/icon.png"
 }
